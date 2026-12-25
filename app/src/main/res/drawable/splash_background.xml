@@ -1,6 +1,6 @@
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:drawable="#0D4937"/>
-    <item android:gravity="center">
+    <item android:drawable="@drawable/ic_launcher_background"/>
+    <item>
         <bitmap android:src="@drawable/ic_quran_foreground" android:gravity="center"/>
     </item>
 </layer-list>
